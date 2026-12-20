@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "id": "tas-motion-tools",
+      "name": "TAS Motion Tools",
+      "description": "A modular motion graphics extension for Adobe After Effects.",
+      "stable_feed": "https://raw.githubusercontent.com/graphictas-arslan/TAS-Motion-Tools-Updates/main/update.json",
+      "beta_feed": "https://raw.githubusercontent.com/graphictas-arslan/TAS-Motion-Tools-Updates/main/beta.json",
+      "install_kind": "cep"
+    }
+  ]
+}
