@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "product": "TAS Motion Tools",
+  "version": "0.4.0",
+  "channel": "stable",
+  "release_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases",
+  "package_url": null,
+  "sha256": null,
+  "minimum_host_version": "27.0",
+  "notes": "Initial public update feed for TAS Motion Tools v0.4.0. The release package will be published here when the installer build is verified."
+}
