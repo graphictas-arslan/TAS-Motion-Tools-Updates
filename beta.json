@@ -1,0 +1,11 @@
+{
+  "release_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases/tag/beta-v0.9.0",
+  "schema_version": 1,
+  "channel": "beta",
+  "version": "0.9.0",
+  "notes": "TAS Motion Tools beta-v0.9.0 (beta channel)",
+  "product": "TAS Motion Tools",
+  "minimum_host_version": "27.0",
+  "sha256": "659013cbe0594786f521c15a89ac4b2e44e51bf537e58031cc183a1e91dfe9a2",
+  "package_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases/download/beta-v0.9.0/TAS-Motion-Tools-Setup-0.9.0.exe"
+}
