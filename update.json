@@ -1,11 +1,11 @@
 {
-  "release_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases/tag/v0.8.2",
   "package_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases/download/v0.8.2/TAS-Motion-Tools-Setup-0.8.2.exe",
-  "minimum_host_version": "27.0",
-  "sha256": "ffb8ef8a3f3be6a211a6082daf140304eccc840ccc65d689f2ee628e0b339e7b",
-  "notes": "TAS Motion Tools v0.8.2",
   "schema_version": 1,
-  "channel": "stable",
+  "version": "0.8.2",
+  "sha256": "6771dccd08a4db3abd0e8aec72a1d0b0222d9a99bdbc95b232d8435526733e9c",
+  "release_url": "https://github.com/graphictas-arslan/TAS-Motion-Tools-Updates/releases/tag/v0.8.2",
   "product": "TAS Motion Tools",
-  "version": "0.8.2"
+  "minimum_host_version": "27.0",
+  "channel": "stable",
+  "notes": "TAS Motion Tools v0.8.2"
 }
